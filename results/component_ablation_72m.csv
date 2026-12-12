@@ -1,0 +1,6 @@
+Variant,Months >= Target,Terminal Wealth ($),Total Gain ($),Accum. Multiple (x),IRR (% p.a.),TWR CAGR (%),Ann. Vol (%),Sharpe Ratio,Sortino Ratio,Max DD (%),Ulcer Index (%),Calmar Ratio,Terminal Funding Ratio,Path Attainment (%),Mean Shortfall (%),Max Shortfall (%),Avg Turnover (%/mo),Total Fees ($)
+Full Multi-Period ST-GAT-NCO,47/72,73001.68,27001.68,1.587,12.55,12.06,11.36,0.83,1.51,-18.7,7.27,0.64,1.182,65.3,1.75,9.34,15.74,803.23
+w/o Inflow-Aware Anchor,57/72,75016.67,29016.67,1.631,13.3,13.66,10.89,0.99,1.94,-18.93,7.15,0.72,1.214,79.2,0.64,5.37,16.95,850.68
+w/o Shortfall & Funding Control,47/72,73075.87,27075.87,1.589,12.58,12.1,11.41,0.83,1.52,-18.45,7.1,0.66,1.183,65.3,1.68,9.34,16.01,825.01
+w/o Horizon Glidepath & Cash Floor,47/72,73086.0,27086.0,1.589,12.58,12.08,11.38,0.83,1.52,-18.7,7.27,0.65,1.183,65.3,1.75,9.34,15.9,818.98
+w/o ST-GAT Neural Signal (Hist Tree),54/72,69858.44,23858.44,1.519,11.35,11.73,9.15,0.97,2.1,-10.36,3.62,1.13,1.131,75.0,0.61,5.52,15.63,865.7

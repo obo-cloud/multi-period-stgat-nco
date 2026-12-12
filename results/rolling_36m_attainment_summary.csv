@@ -1,0 +1,7 @@
+Strategy,Windows,Goal Attainment Prob (%),Median Terminal Wealth ($),Mean Terminal Wealth ($),Expected Shortfall (% Uncond.),Cond. Shortfall if Missed (%),Worst 36M Max DD (%)
+Equal-Weight (1/N),37,43.2,32395.62,33236.78,2.75,4.84,-19.56
+60/40 Balanced (SPY/IEF),37,35.1,31984.23,32394.58,4.2,6.48,-20.61
+MVO Min-Variance,37,0.0,29772.63,29766.85,9.56,9.56,-3.35
+HRP,37,0.0,30040.77,29854.09,9.27,9.27,-0.67
+Myopic ST-GAT-NCO,37,18.9,30624.92,30846.05,7.92,9.77,-22.41
+Multi-Period ST-GAT-NCO (Proposed),37,43.2,32375.01,33545.02,2.98,5.25,-18.97

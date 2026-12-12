@@ -1,0 +1,19 @@
+Regime,Strategy,Months,Cumulative Return (%),CAGR (%),Ann. Vol (%),Sharpe Ratio,Max DD (%)
+2020 COVID-19 Crash & Recovery,Equal-Weight (1/N),12,25.28,25.28,15.49,1.51,-9.98
+2020 COVID-19 Crash & Recovery,60/40 Balanced (SPY/IEF),12,15.87,15.87,14.26,1.07,-9.36
+2020 COVID-19 Crash & Recovery,MVO Min-Variance,12,2.36,2.36,2.62,0.74,-1.44
+2020 COVID-19 Crash & Recovery,HRP,12,0.22,0.22,0.41,-0.47,-0.4
+2020 COVID-19 Crash & Recovery,Myopic ST-GAT-NCO,12,41.6,41.6,17.81,2.04,-7.2
+2020 COVID-19 Crash & Recovery,Multi-Period ST-GAT-NCO (Proposed),12,21.23,21.23,15.99,1.26,-11.04
+2022 Monetary Tightening,Equal-Weight (1/N),12,-17.35,-17.35,12.75,-1.56,-17.24
+2022 Monetary Tightening,60/40 Balanced (SPY/IEF),12,-16.68,-16.68,16.41,-1.13,-17.2
+2022 Monetary Tightening,MVO Min-Variance,12,-2.71,-2.71,3.35,-1.32,-3.26
+2022 Monetary Tightening,HRP,12,0.74,0.74,0.55,-1.81,-0.15
+2022 Monetary Tightening,Myopic ST-GAT-NCO,12,-18.87,-18.87,8.84,-2.5,-16.2
+2022 Monetary Tightening,Multi-Period ST-GAT-NCO (Proposed),12,-16.69,-16.69,12.33,-1.55,-17.3
+2023-2025 Disinflation & Rally,Equal-Weight (1/N),36,57.46,16.34,8.58,1.28,-4.61
+2023-2025 Disinflation & Rally,60/40 Balanced (SPY/IEF),36,51.77,14.92,9.09,1.08,-7.28
+2023-2025 Disinflation & Rally,MVO Min-Variance,36,19.5,6.12,2.41,0.58,-1.7
+2023-2025 Disinflation & Rally,HRP,36,15.5,4.92,0.25,0.91,0.0
+2023-2025 Disinflation & Rally,Myopic ST-GAT-NCO,36,41.42,12.25,8.08,0.91,-4.24
+2023-2025 Disinflation & Rally,Multi-Period ST-GAT-NCO (Proposed),36,65.4,18.26,8.32,1.52,-4.88

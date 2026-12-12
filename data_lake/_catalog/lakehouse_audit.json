@@ -1,0 +1,38 @@
+{
+  "generated_at_utc": "2026-12-04T18:47:18.409314+00:00",
+  "scope": {
+    "start_date": "2018-01-01",
+    "end_date": "2025-12-31",
+    "years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "quality_checks": {
+    "daily_date_bounds": [
+      "2018-01-01",
+      "2025-12-31"
+    ],
+    "monthly_date_bounds": [
+      "2018-01-31",
+      "2025-12-31"
+    ],
+    "daily_null_count": 0,
+    "monthly_null_count": 0,
+    "daily_duplicate_keys": 0,
+    "monthly_rows_exact_96": true,
+    "within_2018_2025_only": true,
+    "walk_forward_oos_months": 72
+  },
+  "storage_footprint": {
+    "parquet_file_count": 76,
+    "total_size_kb": 1695.16,
+    "compression": "snappy"
+  }
+}

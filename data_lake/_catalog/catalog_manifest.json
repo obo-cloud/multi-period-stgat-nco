@@ -1,0 +1,28 @@
+{
+  "lakehouse_name": "paper4_multiasset_lakehouse",
+  "architecture": "Medallion (Bronze -> Silver -> Gold)",
+  "engine": "Apache Parquet (pyarrow 24.0.0)",
+  "date_scope": "2018-01-01 to 2025-12-31 (96 months)",
+  "layers": {
+    "bronze": {
+      "bronze_market_daily_rows": 43830,
+      "bronze_market_monthly_rows": 1248,
+      "bronze_macro_monthly_rows": 96
+    },
+    "silver": {
+      "silver_asset_daily_rows": 37986,
+      "silver_asset_monthly_wide_shape": [
+        96,
+        13
+      ],
+      "silver_macro_monthly_rows": 96
+    },
+    "gold": {
+      "gold_node_features_rows": 1248,
+      "gold_rolling_graph_edges_rows": 12168,
+      "walk_forward_decision_months": 72,
+      "gold_summary_assets": 13,
+      "avg_annualized_rf_pct": 2.5018
+    }
+  }
+}
