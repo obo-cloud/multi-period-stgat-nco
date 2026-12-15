@@ -3,7 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python: 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
 [![Data Lakehouse: Parquet](https://img.shields.io/badge/Lakehouse-Medallion%20Apache%20Parquet-0b7285.svg)](https://parquet.apache.org/)
-[![Status: arXiv Preprint Ready](https://img.shields.io/badge/arXiv-Submission%20Ready-b31b1b.svg)](https://arxiv.org/)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.19974-b31b1b.svg)](https://arxiv.org/abs/2612.19974)
+[![DOI](https://img.shields.io/badge/DOI-10.48550%2FarXiv.2612.19974-blue.svg)](https://doi.org/10.48550/arXiv.2612.19974)
 
 > **Foundational Research Project Manifesto**  
 > *"Intersecting computer science with complex economic ecosystems. Our work applies quantitative finance and data-driven modeling across traditional banking, capital markets, and decentralized cryptocurrency networks."*
@@ -111,6 +112,23 @@ multi-period-stgat-nco/
 ├── LICENSE                                  # MIT License
 ├── README.md
 └── requirements.txt                         # Python package dependencies
+```
+
+---
+
+## Citation
+
+If you find this code, dataset, or research useful in your work, please cite:
+
+```bibtex
+@article{supriadi2026mpstgat,
+  author  = {Supriadi},
+  title   = {Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation},
+  journal = {arXiv preprint arXiv:2612.19974 [q-fin.PM]},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.19974},
+  doi     = {10.48550/arXiv.2612.19974}
+}
 ```
 
 ---
